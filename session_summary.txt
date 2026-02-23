@@ -1,0 +1,8 @@
+Session Summary - Mon Jan  5 22:13:15 2026
+==================================================
+Frames: 1707
+Method: MediaPipe
+Mode: words
+
+Translations:
+- FAMILY FAMILY MONEY DRINK NO MEDICINE
